@@ -110,10 +110,10 @@ const PagePlaceholder = ({ pageId, onNavigate }) => {
       accent: "rewrites rules.",
       sub: "Diclev engineers compounding growth systems that turn your marketing budget into a self-amplifying asset — month after month.",
       stats: [
-        { val: "500+", label: "Brands Scaled", color: "#3cff35" },
-        { val: "12×", label: "Average ROAS", color: "#0077ff" },
+        { val: "500+", label: "Brands Scaled", color: "#FF6B35" },
+        { val: "12×", label: "Average ROAS", color: "#00D4FF" },
         { val: "98%", label: "Client Retention", color: "#22C55E" },
-        { val: "8yr", label: "Years of Edge", color: "#630fb1" },
+        { val: "8yr", label: "Years of Edge", color: "#A855F7" },
       ],
     },
     about: {
@@ -317,7 +317,7 @@ const PagePlaceholder = ({ pageId, onNavigate }) => {
                 { icon: <PhoneIcon sx={{ fontSize: 18 }} />, label: "Phone", val: "+91 94141 55754", color: "#FF6B35", href: "tel:+919414155754" },
                 { icon: <WhatsAppIcon sx={{ fontSize: 18 }} />, label: "WhatsApp", val: "Chat with us", color: "#22C55E", href: "https://wa.me/919414155754" },
                 { icon: <EmailIcon sx={{ fontSize: 18 }} />, label: "Email", val: "diclev@gmail.com", color: "#00D4FF", href: "mailto:diclev@gmail.com" },
-                { icon: <LocationOnIcon sx={{ fontSize: 18 }} />, label: "Office", val: "45 Shakti Nagar, Udaipur", color: "#A855F7", href: "https://maps.google.com/?q=Shakti+Nagar+Udaipur" },
+                { icon: <LocationOnIcon sx={{ fontSize: 18 }} />, label: "Office", val: "12 A government press colony kishanpole, Udaipur", color: "#A855F7", href: "https://www.google.com/maps?q=12+A+Government+Press+Colony+Kishanpole+Udaipur" },
               ].map((c, i) => (
                 <Box
                   key={i}
@@ -424,7 +424,7 @@ const AppFooter = ({ onNavigate }) => (
             links: [
               { label: "+91 94141 55754", id: "contact" },
               { label: "diclev@gmail.com", id: "contact" },
-              { label: "45 Shakti Nagar, Udaipur", id: "contact" },
+              { label: "12 A government press colony kishanpole, Udaipur", id: "contact" },
               { label: "Rajasthan, India", id: "contact" },
             ],
           },

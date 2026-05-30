@@ -142,10 +142,10 @@ const contactInfo = [
   {
     icon: <LocationOnIcon sx={{ fontSize: 22 }} />,
     label: "Office",
-    value: "45, Shakti Nagar",
+    value: "12 A government press colony kishanpole",
     sub: "Udaipur, Rajasthan, India",
     color: "#A855F7",
-    href: "https://maps.google.com/?q=Shakti+Nagar+Udaipur+Rajasthan",
+    href: "https://www.google.com/maps?q=12+A+Government+Press+Colony+Kishanpole+Udaipur",
     action: "Get directions",
   },
 ];
@@ -727,14 +727,14 @@ export default function DiclевContact() {
                           <Box>
                             <Typography variant="body2" sx={{ fontWeight: 700, mb: 0.3 }}>Our Office</Typography>
                             <Typography variant="body2" sx={{ color: "text.secondary", lineHeight: 1.7, fontSize: "0.88rem" }}>
-                              45, Shakti Nagar<br />
+                              12 A government press colony kishanpole<br />
                               Udaipur, Rajasthan — 313 001<br />
                               India 🇮🇳
                             </Typography>
                             <Button
                               size="small"
                               component="a"
-                              href="https://maps.google.com/?q=Shakti+Nagar+Udaipur+Rajasthan"
+                              href="https://www.google.com/maps?q=12+A+Government+Press+Colony+Kishanpole+Udaipur"
                               target="_blank"
                               endIcon={<EastIcon sx={{ fontSize: "12px !important" }} />}
                               sx={{
@@ -971,12 +971,12 @@ export default function DiclевContact() {
                 }}>
                   <Typography variant="body2" sx={{ fontWeight: 800, mb: 0.3 }}>Diclev Digital</Typography>
                   <Typography variant="caption" sx={{ color: "text.secondary", display: "block" }}>
-                    45, Shakti Nagar, Udaipur, Rajasthan
+                    12 A government press colony kishanpole , Udaipur, Rajasthan
                   </Typography>
                   <Button
                     size="small"
                     component="a"
-                    href="https://maps.google.com/?q=Shakti+Nagar+Udaipur+Rajasthan"
+                    href="https://www.google.com/maps?q=12+A+Government+Press+Colony+Kishanpole+Udaipur"
                     target="_blank"
                     endIcon={<EastIcon sx={{ fontSize: "12px !important" }} />}
                     sx={{
@@ -1015,7 +1015,7 @@ export default function DiclевContact() {
             <Reveal delay={120}>
               <Grid container spacing={2}>
                 {[
-                  { icon: <LocationOnIcon sx={{ fontSize: 18 }} />, label: "Address", value: "45, Shakti Nagar, Udaipur, Rajasthan — 313001", color: "#A855F7" },
+                  { icon: <LocationOnIcon sx={{ fontSize: 18 }} />, label: "Address", value: "12 A government press colony kishanpole, Udaipur, Rajasthan — 313001", color: "#A855F7" },
                   { icon: <PhoneIcon sx={{ fontSize: 18 }} />, label: "Phone", value: "+91 94141 55754", color: "#FF6B35" },
                   { icon: <EmailIcon sx={{ fontSize: 18 }} />, label: "Email", value: "diclev@gmail.com", color: "#00D4FF" },
                   { icon: <AccessTimeIcon sx={{ fontSize: 18 }} />, label: "Hours", value: "Mon–Sat · 9am – 7pm IST", color: "#22C55E" },
